@@ -1,0 +1,91 @@
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.App h2 {
+  margin-bottom: 20px;
+}
+
+.table {
+  border-collapse: collapse;
+  width: 75%;
+}
+
+.table th, .table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.table th {
+  background-color: #555151;
+  color: white;
+}
+
+.table tr{
+  background-color: #f9f9f9;
+  color: black;
+}
+
+.actions-row {
+  display: flex;
+  flex-direction: row;
+}
+
+.button {
+  padding: 5px 10px;
+  margin: auto 5px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+.add-container {
+  display: flex;
+  text-align: left;
+  flex-direction: column;
+  width: 75%;
+  margin-top: 20px;
+}
+
+.toggle-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.add-toggle {
+  display: block;
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+.input {
+  padding: 8px;
+  margin : 5px;
+  border: 1px solid #ddd;
+  min-width: 15%;
+  background-color: #f9f9f9;
+  color: black;
+}
+
+.select {
+  color: black;
+  padding: 8px;
+  margin: 5px;
+  border: 1px solid #ddd;
+}
+
+.add, .cancel {
+  min-width: 5%;
+  max-width: 15%;
+}
