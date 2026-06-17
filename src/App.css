@@ -86,6 +86,30 @@
 }
 
 .add, .cancel {
-  min-width: 5%;
+  min-width: 10%;
   max-width: 15%;
+}
+
+@media (max-width: 600px) {
+  .table, .add-container {
+    width: 95%;
+  }
+
+  .toggle-container {
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    flex : 3;
+    text-align: center;
+  }
+
+  .input {
+    width: 50%;
+    margin: 5px 0;
+  }
+
+  .add, .cancel {
+    width: 100%;
+    margin: 5px;
+  }
 }
